@@ -32,7 +32,7 @@ namespace Aula_002
             graduação = Console.ReadLine()!;
             Console.Clear();
 
-            Console.WriteLine($"Meu nome é {nome}, tenho {idade} anos, meus dois passatempos são \n{passatempo1} e {passatempo2}, a graduação que quero segir é {graduação}");
+            Console.WriteLine($"Meu nome é {nome}, tenho {idade} anos, meus dois passatempos são \n{passatempo1} e {passatempo2}, a graduação que quero fazer é {graduação}");
             
 
 
